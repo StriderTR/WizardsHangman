@@ -1,0 +1,5 @@
+* data bank: words, music, text, fonts (read-only data, ROM window >6000)
+       AORG >6040
+       COPY "artdb.inc"
+       COPY "dbgame.inc"
+       COPY "snd.inc"

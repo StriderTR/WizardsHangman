@@ -1,0 +1,44 @@
+*
+* WIZARD'S HANGMAN - cartridge header, boot code (bank 0) and RAM loader.
+* Free and open source.
+*
+       COPY "bootvars.inc"
+       AORG >6000
+       DATA >AA01,>0000,>0000,>600C,>0000,>0000
+* program list entry
+       DATA >0000,>7F80
+       BYTE 16
+       TEXT 'WIZARD'
+       BYTE 39
+       TEXT 'S HANGMAN'
+       BYTE 0
+       EVEN
+       AORG >6040
+BOOT   LIMI 0
+       LWPI >8300
+       LI   R0,LDRSRC
+       LI   R1,>2000
+       LI   R2,(LDREND-LDRSRC)/2
+BC1    MOV  *R0+,*R1+
+       DEC  R2
+       JNE  BC1
+       B    @>2000
+* ---- RAM loader: position independent, runs at >2000
+LDRSRC LI   R5,>A000
+       LI   R6,PAYW
+       CLR  R7
+LB1    INCT R7
+       CLR  @>6000(R7)
+       LI   R1,>6040
+       LI   R2,BANKW
+       C    R6,R2
+       JHE  LB2
+       MOV  R6,R2
+LB2    S    R2,R6
+LB3    MOV  *R1+,*R5+
+       DEC  R2
+       JNE  LB3
+       MOV  R6,R6
+       JNE  LB1
+       B    @>A000
+LDREND EQU $

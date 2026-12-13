@@ -4,6 +4,8 @@ A spooky castle word game for the Texas Instruments TI-99/4A, made for the Pico9
 
 A wizard has been captured and stands on the gallows platform above a trapdoor. Guess the secret word one letter at a time. Every wrong guess sends him up one stair while the castle guards fire a bolt at him, and after 8 misses the trapdoor opens. Spell the word first and he is set free.
 
+<p align="center"><img src="https://stridertr.github.io/ClassicGeekSoftware/wizards-hangman.png" alt="Wizard's Hangman screenshot"></p>
+
 ## Download
 
 **[Get the latest release](https://github.com/StriderTR/WizardsHangman/releases/latest)**

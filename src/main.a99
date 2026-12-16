@@ -1149,6 +1149,7 @@ QP1    MOVB *R1+,@VDPWD
        BL   @VREG
        LI   R1,>00B2
        BL   @VREG
+       CLR  @>6000
        BLWP @>0000
 VSETW  SWPB R0
        MOVB R0,@VDPWA

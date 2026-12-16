@@ -67,6 +67,10 @@ This writes `build/WizardsHangman8.bin`, the 64K cartridge image.
 
 To change the word list, edit `tools/wizwords.py` (A-Z words, 4-8 letters) and rebuild.
 
+## Changes
+
+- **v1.1:** After you quit, the TI master menu now lists your loader (FinalGROM 99 or PicoPEB) and this game again, as it did before the first run. The game now switches back to the first ROM bank just before it quits. Nothing else changed.
+
 ## Credits
 
 Ideas, design direction and real-hardware testing by **The Classic Geek**. Code, art conversion, sound and tools by Claude (Claude Sonnet 5.5), 2026.
